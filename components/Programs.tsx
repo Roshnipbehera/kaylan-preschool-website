@@ -21,19 +21,19 @@ const PROGRAM_DETAILS: Record<string, { desc: string; focus: string[]; timing: s
   "Playgroup (L0)": {
     desc: "A gentle, joyful first step into social learning, sensory discovery, and motor coordination.",
     focus: ["Sensory & tactile play", "Fine & gross motor skills", "Circle time & rhymes"],
-    timing: "8:30 AM – 12:00 PM",
+    timing: "8:30 AM – 1:30 PM",
     peekEmoji: "🐥",
   },
   "Nursery (L1)": {
     desc: "Building confidence, curious vocabulary, early phonics, and foundational math concepts.",
     focus: ["Jolly Phonics sounds", "Kreedo math materials", "Storytelling & puppet joy"],
-    timing: "8:30 AM – 12:30 PM",
+    timing: "8:30 AM – 1:30 PM",
     peekEmoji: "🌱",
   },
   "Junior KG (L3)": {
     desc: "Nurturing independent thinking, structured writing grip, early reading, and scientific curiosity.",
     focus: ["Guided phonetic reading", "Math beads & logic", "Nature & mini-STEM experiments"],
-    timing: "8:30 AM – 1:00 PM",
+    timing: "8:30 AM – 1:30 PM",
     peekEmoji: "🚀",
   },
   "Senior KG (L4)": {
@@ -45,7 +45,7 @@ const PROGRAM_DETAILS: Record<string, { desc: string; focus: string[]; timing: s
   "Daycare & After-School": {
     desc: "Loving, secure extended care and engaging after-school hobby clubs for working parents.",
     focus: ["Individual rest & nap pods", "Homework guidance & reading", "Sports & creative hobby clubs"],
-    timing: "8:30 AM – 6:30 PM",
+    timing: "8:30 AM – 5:30 / 6:00 PM",
     peekEmoji: "🧸",
   },
 };
@@ -58,7 +58,7 @@ function House({ h, i }: { h: ProgramHouse; i: number }) {
   const details = (matchedKey ? PROGRAM_DETAILS[matchedKey] : PROGRAM_DETAILS[h.name]) ?? {
     desc: "Montessori-inspired holistic early education.",
     focus: ["Child-centric learning", "Play & discovery"],
-    timing: "8:30 AM – 12:30 PM",
+    timing: "8:30 AM – 1:30 PM",
     peekEmoji: "⭐",
   };
 

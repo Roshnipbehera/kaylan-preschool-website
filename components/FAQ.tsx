@@ -20,7 +20,7 @@ const SEED: FaqContent = {
     },
     {
       q: "What is the teacher-to-child ratio in your classrooms?",
-      a: "We strictly maintain a 1:8 teacher-to-child ratio across all classrooms, accompanied by a dedicated, trained support attendant (didi). This ensures every toddler receives personalized attention, emotional warmth, and careful observation.",
+      a: "We strictly maintain a 1:12 teacher-to-child ratio across all classrooms, accompanied by a dedicated, trained support attendant (didi). This ensures every toddler receives personalized attention, emotional warmth, and careful observation.",
     },
     {
       q: "Are the classrooms and campus covered by CCTV surveillance?",
@@ -28,7 +28,7 @@ const SEED: FaqContent = {
     },
     {
       q: "Do you offer extended care and after-school programs?",
-      a: "Yes! Extended care and after-school facilities operate until 6:30 PM for children. It includes school homework assistance, guided hobby workshops, reading nooks, and supervised outdoor lawn play (parents send child's home-packed food and snacks according to their dietary preference).",
+      a: "Yes! Extended care and after-school facilities operate until 5:30 PM / 6:00 PM for children. It includes school homework assistance, guided hobby workshops, reading nooks, and supervised outdoor lawn play (parents send child's home-packed food and snacks according to their dietary preference).",
     },
     {
       q: "How do you handle hygiene, sanitization, and health emergencies?",

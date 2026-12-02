@@ -289,7 +289,7 @@ export default function Hero() {
               className="absolute -bottom-3 left-10 bg-white/95 backdrop-blur-md px-4 py-2.5 rounded-2xl shadow-xl border border-white/80 flex items-center gap-2.5 text-left z-30 hidden md:flex"
             >
               <div className="w-9 h-9 rounded-full bg-candy/15 flex items-center justify-center text-candy font-bold text-sm">
-                1:8
+                1:12
               </div>
               <div>
                 <p className="text-xs font-heading font-bold text-[#3a2e4d]">Montessori Guided</p>

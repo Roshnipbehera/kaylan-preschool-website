@@ -36,7 +36,7 @@ const PROGRAMS = [
   "Nursery L1 (3 – 4 Yrs)",
   "Junior KG L3 (4 – 5 Yrs)",
   "Senior KG L4 (5 – 6 Yrs)",
-  "Daycare (Ages 1 – 10 Yrs · Till 6:30 PM)",
+  "Daycare (Ages 1 – 10 Yrs · Till 5:30 / 6:00 PM)",
   "After-School Program (Ages 4 – 10 Yrs)",
 ];
 

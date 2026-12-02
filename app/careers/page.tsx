@@ -71,7 +71,7 @@ const PERKS = [
   },
   {
     icon: Users,
-    title: "Optimal 1:8 Student Ratio",
+    title: "Optimal 1:12 Student Ratio",
     desc: "Never feel overwhelmed with 30 children in a room. Small, intimate batches ensure you build meaningful bonds.",
   },
   {

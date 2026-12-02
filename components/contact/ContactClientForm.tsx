@@ -182,7 +182,7 @@ export function ContactClientForm() {
               <option value="Nursery L1">Nursery L1 (3 – 4 yrs)</option>
               <option value="Junior KG L3">Junior KG L3 (4 – 5 yrs)</option>
               <option value="Senior KG L4">Senior KG L4 (5 – 6 yrs)</option>
-              <option value="Daycare">Daycare (Ages 1 – 10 yrs · till 6:30 PM)</option>
+              <option value="Daycare">Daycare (Ages 1 – 10 yrs · till 5:30 / 6:00 PM)</option>
               <option value="After-School Program">After-School Program (Ages 4 – 10 yrs)</option>
               <option value="Campus Tour">General Campus Tour</option>
             </select>

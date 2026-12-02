@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 
 const STATS = [
   { value: "500+", label: "Happy Little Learners", icon: "🌱" },
-  { value: "1:8", label: "Teacher to Child Ratio", icon: "👩‍🏫" },
+  { value: "1:12", label: "Teacher to Child Ratio", icon: "👩‍🏫" },
   { value: "100%", label: "Montessori & Kreedo Guided", icon: "⭐" },
 ];
 
@@ -180,7 +180,7 @@ export default function AboutPage() {
                   <CheckCircle2 size={20} className="text-leaf shrink-0 mt-0.5" />
                   <div>
                     <h4 className="font-heading font-bold text-sm text-[#3a2e4d]">Safe Daycare</h4>
-                    <p className="text-xs text-[#5b4b6b]">Loving care until 6:30 PM for IT parents</p>
+                    <p className="text-xs text-[#5b4b6b]">Loving care until 5:30 / 6:00 PM for IT parents</p>
                   </div>
                 </div>
               </div>

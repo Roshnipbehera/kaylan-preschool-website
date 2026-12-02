@@ -46,7 +46,7 @@ export default function Welcome() {
             <p className="text-xs sm:text-sm font-heading font-semibold text-[#5b4b6b] mt-1">Happy Graduates</p>
           </div>
           <div className="bg-[#F0FDF4] p-5 rounded-3xl border border-leaf/30 text-center shadow-sm hover:shadow-md transition-shadow">
-            <p className="font-display text-3xl sm:text-4xl font-extrabold text-leaf">1:8</p>
+            <p className="font-display text-3xl sm:text-4xl font-extrabold text-leaf">1:12</p>
             <p className="text-xs sm:text-sm font-heading font-semibold text-[#5b4b6b] mt-1">Teacher-Child Ratio</p>
           </div>
           <div className="bg-[#FAF5FF] p-5 rounded-3xl border border-lavender/40 text-center shadow-sm hover:shadow-md transition-shadow">
@@ -109,7 +109,7 @@ export default function Welcome() {
               },
               {
                 title: "Extended Care for Parents",
-                desc: "Reliable, warm extended care till 6:30 PM with wholesome snack assistance, quiet rest zones, and engaging post-school play.",
+                desc: "Reliable, warm extended care till 5:30 / 6:00 PM with wholesome snack assistance, quiet rest zones, and engaging post-school play.",
                 icon: "🎒",
                 badge: "Extended Care",
               },

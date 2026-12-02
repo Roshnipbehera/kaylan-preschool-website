@@ -25,7 +25,7 @@ const PROGRAMS = [
     id: "playgroup",
     title: "Playgroup (L0)",
     age: "2 – 3 Years",
-    timing: "8:30 AM – 12:00 PM",
+    timing: "8:30 AM – 1:30 PM",
     badge: "Level 0 · First Steps",
     badgeColor: "bg-candy/15 text-candy border-candy/30",
     bgGradient: "from-candy/10 via-white to-white",
@@ -36,14 +36,14 @@ const PROGRAMS = [
       "Fine & gross motor development exercises",
       "Musical rhymes, circle time & social smiles",
       "Potty training support & self-feeding confidence",
-      "Low 1:6 caretaker to toddler attention",
+      "Balanced 1:12 student-teacher ratio with dedicated caretaker attention",
     ],
   },
   {
     id: "nursery",
     title: "Nursery (L1)",
     age: "3 – 4 Years",
-    timing: "8:30 AM – 12:30 PM",
+    timing: "8:30 AM – 1:30 PM",
     badge: "Level 1 · Wonder Years",
     badgeColor: "bg-sky/20 text-sky border-sky/30",
     bgGradient: "from-sky/10 via-white to-white",
@@ -61,7 +61,7 @@ const PROGRAMS = [
     id: "junior-kg",
     title: "Junior KG (L3)",
     age: "4 – 5 Years",
-    timing: "8:30 AM – 1:00 PM",
+    timing: "8:30 AM – 1:30 PM",
     badge: "Level 3 · Little Thinkers",
     badgeColor: "bg-leaf/20 text-leaf border-leaf/30",
     bgGradient: "from-leaf/10 via-white to-white",
@@ -97,7 +97,7 @@ const PROGRAMS = [
     id: "daycare",
     title: "Daycare (Toddlers to Primary)",
     age: "1 Year – 10 Years",
-    timing: "8:30 AM – 6:30 PM (Flexible Shifts)",
+    timing: "8:30 AM – 5:30 / 6:00 PM (Flexible Shifts)",
     badge: "Loving Home Away From Home",
     badgeColor: "bg-sunshine/30 text-[#6B5300] border-sunshine/40",
     bgGradient: "from-sunshine/10 via-white to-white",
@@ -115,7 +115,7 @@ const PROGRAMS = [
     id: "after-school",
     title: "After-School Program",
     age: "4 – 10 Years",
-    timing: "1:30 PM – 6:30 PM (Mon – Fri)",
+    timing: "1:30 PM – 5:30 / 6:00 PM (Mon – Fri)",
     badge: "Homework & Enrichment",
     badgeColor: "bg-emerald-100 text-emerald-800 border-emerald-300",
     bgGradient: "from-emerald-50/40 via-white to-white",
@@ -138,7 +138,7 @@ const DAILY_SCHEDULE = [
   { time: "10:30 AM – 11:00 AM", event: "Snack Break & Social Grace", desc: "Mindful eating of home-packed snack, table manners, washing hands, and pleasant chatter." },
   { time: "11:00 AM – 11:45 AM", event: "Outdoor Adventure & Gross Motor", desc: "Turf playground, wooden obstacle balance beams, tricycle track, and sandpit fun." },
   { time: "11:45 AM – 12:30 PM", event: "Art, Music & Creative Studio", desc: "Finger-painting, clay modeling, percussion rhythm instruments, and dramatic play." },
-  { time: "12:30 PM – 01:30 PM", event: "Lunch Box, Storybook Circle & Departure", desc: "Family-style lunch, puppet theatre, vocabulary reflection, and warm dismissal (classes conclude between 12:00 PM and 1:30 PM)." },
+  { time: "12:30 PM – 01:30 PM", event: "Lunch Box, Storybook Circle & Departure", desc: "Family-style lunch, puppet theatre, vocabulary reflection, and warm dismissal (all preschool classes conclude at 1:30 PM)." },
 ];
 
 export default function ProgramsPage() {
@@ -208,7 +208,7 @@ export default function ProgramsPage() {
                     <div className="p-4 rounded-2xl bg-white/70 backdrop-blur-sm border border-white">
                       <p className="text-xs font-heading font-bold text-[#3a2e4d] mb-1">Teacher-Child Ratio</p>
                       <p className="text-xs text-[#5b4b6b]">
-                        {prog.id === "playgroup" ? "1:6" : "1:8"} with dedicated support attendants.
+                        1:12 with dedicated support attendants.
                       </p>
                     </div>
                   </div>
@@ -308,7 +308,7 @@ export default function ProgramsPage() {
             <h2 className="font-display text-3xl font-bold mb-3">Ready to Give Your Child the Best Start?</h2>
             <p className="text-white/90 text-sm max-w-xl mx-auto mb-8 leading-relaxed">
               Admissions for the 2026-27 academic session are now open. Seats per batch are strictly limited to 12
-              students to maintain our personalized 1:8 ratio.
+              students to maintain our personalized 1:12 ratio.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link

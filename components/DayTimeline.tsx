@@ -69,9 +69,9 @@ const DAY: DayScheduleItem[] = [
   },
   {
     time: "1:00 PM – 1:30 PM",
-    label: "Storybook Circle & Staggered Departure",
+    label: "Storybook Circle & Departure",
     emoji: "🏡",
-    desc: "Review of daily joys, favorite picture books, and secure parent pickup (Playgroup/Nursery dismiss 12:00–12:30 PM; Junior/Senior KG dismiss 1:00–1:30 PM).",
+    desc: "Review of daily joys, favorite picture books, and secure parent pickup (Playgroup, Nursery, Junior KG & Senior KG dismiss at 1:30 PM).",
     tag: "Farewell & Reconnection",
     tagColor: "bg-[#FFF7ED] text-[#C2410C]",
   },
@@ -149,7 +149,7 @@ export default function DayTimeline() {
           <div className="flex flex-wrap justify-center gap-4 text-xs font-heading font-bold text-[#3a2e4d]">
             <span className="bg-white/80 px-3.5 py-1.5 rounded-full shadow-sm">🛡️ Verified Female Staff</span>
             <span className="bg-white/80 px-3.5 py-1.5 rounded-full shadow-sm">📹 24/7 CCTV Safe Campus</span>
-            <span className="bg-white/80 px-3.5 py-1.5 rounded-full shadow-sm">🌱 1:6 / 1:8 Low Child-Teacher Ratios</span>
+            <span className="bg-white/80 px-3.5 py-1.5 rounded-full shadow-sm">🌱 1:12 Student-Teacher Ratio</span>
           </div>
         </motion.div>
       </div>
