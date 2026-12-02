@@ -7,14 +7,14 @@ import { ContactClientForm } from "@/components/contact/ContactClientForm";
 export const metadata: Metadata = {
   title: "Contact Us & Campus Location | Kaylan Preschool",
   description:
-    "Contact Kaylan Preschool in Electronic City, Bangalore. Phone: +91 96636 30221, Email: info@kaylanpreschool.com. Get Google Maps driving directions and visit our campus.",
+    "Contact Kaylan Preschool in Electronic City, Bangalore. Phone: +91 96636 30221, Email: info@kaylanpreschool.in. Get Google Maps driving directions and visit our campus.",
   alternates: {
     canonical: "/contact",
   },
   openGraph: {
     title: "Contact Us & Campus Location | Kaylan Preschool",
     description:
-      "Contact Kaylan Preschool in Electronic City, Bangalore. Phone: +91 96636 30221, Email: info@kaylanpreschool.com. Get Google Maps driving directions and visit our campus.",
+      "Contact Kaylan Preschool in Electronic City, Bangalore. Phone: +91 96636 30221, Email: info@kaylanpreschool.in. Get Google Maps driving directions and visit our campus.",
     url: "/contact",
   },
 };
@@ -89,8 +89,8 @@ export default function ContactPage() {
                   <div>
                     <h4 className="font-heading font-bold text-[#3a2e4d]">Admissions & Info Emails</h4>
                     <p className="text-xs text-[#5b4b6b] mt-1 space-y-0.5">
-                      <a href="mailto:info@kaylanpreschool.com" className="hover:text-candy font-semibold block">
-                        info@kaylanpreschool.com
+                      <a href="mailto:info@kaylanpreschool.in" className="hover:text-candy font-semibold block">
+                        info@kaylanpreschool.in
                       </a>
                       <a href="mailto:kpsdc01@gmail.com" className="text-[#5b4b6b] hover:text-candy block text-xs">
                         kpsdc01@gmail.com

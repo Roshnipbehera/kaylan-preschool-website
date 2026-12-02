@@ -173,7 +173,7 @@ export default function CareersPage() {
 
                   <div className="shrink-0">
                     <a
-                      href={`mailto:careers@kaylanpreschool.com?subject=Application%20for%20${encodeURIComponent(role.title)}`}
+                      href={`mailto:info@kaylanpreschool.in?subject=Application%20for%20${encodeURIComponent(role.title)}`}
                       className="inline-flex items-center gap-2 bg-candy text-white font-heading font-bold px-6 py-3 rounded-full text-xs shadow-md hover:bg-candy/90 hover:scale-105 transition-all"
                     >
                       <Mail size={15} />
@@ -191,10 +191,10 @@ export default function CareersPage() {
                 We are always eager to meet enthusiastic teachers! Send your resume and a short note to:
               </p>
               <a
-                href="mailto:careers@kaylanpreschool.com"
+                href="mailto:info@kaylanpreschool.in"
                 className="font-heading font-bold text-candy text-base hover:underline"
               >
-                careers@kaylanpreschool.com
+                info@kaylanpreschool.in
               </a>
             </div>
           </div>

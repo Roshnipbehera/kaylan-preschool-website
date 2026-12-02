@@ -17,7 +17,7 @@ export async function sendMail(to: string, subject: string, html: string): Promi
     return;
   }
   await transporter.sendMail({
-    from: process.env.SMTP_FROM ?? "Kaylan Preschool <no-reply@kaylanpreschool.com>",
+    from: process.env.SMTP_FROM ?? "Kaylan Preschool <no-reply@kaylanpreschool.in>",
     to,
     subject,
     html,

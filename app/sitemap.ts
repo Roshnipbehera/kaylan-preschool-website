@@ -1,8 +1,7 @@
 import type { MetadataRoute } from "next";
 import { listPosts, listAuthors } from "@/lib/api/blog";
 import { listEvents } from "@/lib/api/events";
-
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://kaylanpreschool.in";
+import { SITE_URL } from "@/lib/seo/siteUrl";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticRoutes: MetadataRoute.Sitemap = [

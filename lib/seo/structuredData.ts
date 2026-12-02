@@ -2,7 +2,7 @@
 // (plain objects) so both server components and client components can render
 // them via <script type="application/ld+json" dangerouslySetInnerHTML={...} />.
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://kaylanpreschool.in";
+import { SITE_URL } from "@/lib/seo/siteUrl";
 
 export function preschoolStructuredData() {
   return {
@@ -15,7 +15,7 @@ export function preschoolStructuredData() {
     logo: `${SITE_URL}/brand/kaylan-logo.png`,
     image: `${SITE_URL}/brand/koki-mascot-final.png`,
     telephone: "+91 96636 30221",
-    email: "info@kaylanpreschool.com",
+    email: "info@kaylanpreschool.in",
     hasMap:
       "https://www.google.com/maps/place/Kaylan+Preschool/@12.8476486,77.6424096,17z/data=!4m8!3m7!1s0x3bae6b9b672e8d85:0xd95610aa3ce6c9e2!8m2!3d12.8476486!4d77.6424096!9m1!1b1!16s%2Fg%2F11vk7cj610!18m1!1e1?entry=ttu",
     geo: {

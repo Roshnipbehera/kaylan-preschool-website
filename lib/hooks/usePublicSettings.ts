@@ -8,7 +8,7 @@ import { getPublicSettings } from "@/lib/api/settings";
 import type { PublicSettings } from "@/lib/types/settings";
 
 const SEED: PublicSettings = {
-  contactEmail: "info@kaylanpreschool.com",
+  contactEmail: "info@kaylanpreschool.in",
   secondaryEmail: "kpsdc01@gmail.com",
   contactPhone: "+91 96636 30221",
   address: "#30 Prakruthi Residential Layout, Bettadasanpura, Electronic City Ph 1, Bangalore – 560100 (Near Neo Hospital, Doddathoguru)",

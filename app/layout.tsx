@@ -5,6 +5,7 @@ import CursorSparkle from "@/components/CursorSparkle";
 import FloatingButtons from "@/components/FloatingButtons";
 import { Providers } from "./providers";
 import { preschoolStructuredData } from "@/lib/seo/structuredData";
+import { SITE_URL } from "@/lib/seo/siteUrl";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -27,10 +28,11 @@ const plusJakarta = Plus_Jakarta_Sans({
   display: "swap",
 });
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://kaylanpreschool.in";
-
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  verification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+    ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
+    : undefined,
   title: {
     default: "Kaylan Preschool | Where Little Dreams Begin — Electronic City, Bangalore",
     template: "%s | Kaylan Preschool",
