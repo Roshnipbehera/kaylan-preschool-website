@@ -1,9 +1,11 @@
 import type { MetadataRoute } from "next";
-import { listPosts, listAuthors } from "@/lib/api/blog";
-import { listEvents } from "@/lib/api/events";
+import defaultPosts from "@/data/blog/posts.json";
+import defaultAuthors from "@/data/blog/authors.json";
 import { SITE_URL } from "@/lib/seo/siteUrl";
 
-export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+export const dynamic = "force-static";
+
+export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: `${SITE_URL}/`, changeFrequency: "weekly", priority: 1.0 },
     { url: `${SITE_URL}/about`, changeFrequency: "weekly", priority: 0.9 },
@@ -18,43 +20,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE_URL}/admissions/apply`, changeFrequency: "monthly", priority: 0.9 },
   ];
 
-  let postRoutes: MetadataRoute.Sitemap = [];
-  try {
-    const posts = await listPosts({ publishedOnly: true });
-    postRoutes = posts.map((p) => ({
-      url: `${SITE_URL}/blog/${p.slug}`,
-      lastModified: p.updatedAt,
-      changeFrequency: "weekly",
-      priority: 0.6,
-    }));
-  } catch {
-    postRoutes = [];
-  }
+  const postRoutes: MetadataRoute.Sitemap = defaultPosts.map((p) => ({
+    url: `${SITE_URL}/blog/${p.slug}`,
+    lastModified: p.updatedAt,
+    changeFrequency: "weekly",
+    priority: 0.6,
+  }));
 
-  let authorRoutes: MetadataRoute.Sitemap = [];
-  try {
-    const authors = await listAuthors();
-    authorRoutes = authors.map((a) => ({
-      url: `${SITE_URL}/blog/author/${a.slug}`,
-      changeFrequency: "monthly",
-      priority: 0.4,
-    }));
-  } catch {
-    authorRoutes = [];
-  }
+  const authorRoutes: MetadataRoute.Sitemap = defaultAuthors.map((a) => ({
+    url: `${SITE_URL}/blog/author/${a.slug}`,
+    changeFrequency: "monthly",
+    priority: 0.4,
+  }));
 
-  let eventRoutes: MetadataRoute.Sitemap = [];
-  try {
-    const events = await listEvents();
-    eventRoutes = events.map((e) => ({
-      url: `${SITE_URL}/events#${e.id}`,
-      lastModified: e.updatedAt,
-      changeFrequency: "weekly",
-      priority: 0.5,
-    }));
-  } catch {
-    eventRoutes = [];
-  }
-
-  return [...staticRoutes, ...postRoutes, ...authorRoutes, ...eventRoutes];
+  return [...staticRoutes, ...postRoutes, ...authorRoutes];
 }
