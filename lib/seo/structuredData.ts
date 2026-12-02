@@ -91,8 +91,8 @@ export function preschoolStructuredData() {
       {
         "@type": "OpeningHoursSpecification",
         dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-        opens: "08:30",
-        closes: "18:00",
+        opens: "09:00",
+        closes: "17:30",
       },
     ],
     sameAs: [

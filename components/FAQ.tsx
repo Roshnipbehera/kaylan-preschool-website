@@ -28,7 +28,7 @@ const SEED: FaqContent = {
     },
     {
       q: "Do you offer extended care and after-school programs?",
-      a: "Yes! Extended care and after-school facilities operate until 5:30 PM / 6:00 PM for children. It includes school homework assistance, guided hobby workshops, reading nooks, and supervised outdoor lawn play (parents send child's home-packed food and snacks according to their dietary preference).",
+      a: "Yes! Extended daycare and after-school facilities operate from 9:30 AM – 5:30 PM for children. It includes school homework assistance, guided hobby workshops, reading nooks, and supervised outdoor lawn play (parents send child's home-packed food and snacks according to their dietary preference).",
     },
     {
       q: "How do you handle hygiene, sanitization, and health emergencies?",

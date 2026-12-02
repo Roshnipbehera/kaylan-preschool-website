@@ -108,7 +108,7 @@ export default function Contact() {
                   <Clock className="w-5 h-5 text-candy shrink-0" />
                   <div>
                     <p className="font-heading font-bold text-xs uppercase tracking-wider text-[#8a7a9a]">Campus Tour Timings</p>
-                    <p className="font-heading font-semibold text-sm">Mon – Fri: 8:30 AM – 3:30 PM · Sat: 9:00 AM – 1:00 PM</p>
+                    <p className="font-heading font-semibold text-sm">Mon – Fri: 9:00 AM – 5:30 PM · Sat: 9:00 AM – 1:00 PM</p>
                   </div>
                 </div>
 

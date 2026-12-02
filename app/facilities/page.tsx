@@ -55,7 +55,7 @@ const FACILITIES = [
     title: "Daycare & After-School Sanctuary",
     icon: HeartHandshake,
     image: "/images/gallery-music.jpg",
-    desc: "Quiet, climate-controlled rest suite with individual sanitized wooden cots, homework guidance stations, and loving caregiver supervision for ages 1 to 10 years till 5:30 / 6:00 PM.",
+    desc: "Quiet, climate-controlled rest suite with individual sanitized wooden cots, homework guidance stations, and loving caregiver supervision for ages 1 to 10 years (9:30 AM – 5:30 PM).",
   },
 ];
 

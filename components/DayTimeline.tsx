@@ -12,7 +12,7 @@ interface DayScheduleItem {
 
 const DAY: DayScheduleItem[] = [
   {
-    time: "8:30 AM",
+    time: "9:00 AM",
     label: "Warm Morning Welcome",
     emoji: "🌅",
     desc: "Personal temperature check, shoe-rack independence, and warm teacher greetings with smiles.",
@@ -20,7 +20,7 @@ const DAY: DayScheduleItem[] = [
     tagColor: "bg-[#FFF0F5] text-candy",
   },
   {
-    time: "9:00 AM",
+    time: "9:15 AM",
     label: "Morning Circle & Songs",
     emoji: "🧑‍🤝‍🧑",
     desc: "Good-morning action songs, calendar & weather discovery, emotions check-in, and theme of the day.",
@@ -86,7 +86,7 @@ export default function DayTimeline() {
         </span>
         <h2 className="font-display text-4xl sm:text-5xl font-bold mb-3 text-[#3a2e4d]">A Day at Kaylan ⏰</h2>
         <p className="text-[#5b4b6b] max-w-xl mx-auto mb-16 text-base sm:text-lg">
-          A thoughtful, predictable preschool rhythm designed to balance child-led discovery, physical outdoor play, healthy habits, and joyful early learning. (Classes run 8:30 AM to 1:30 PM).
+          A thoughtful, predictable preschool rhythm designed to balance child-led discovery, physical outdoor play, healthy habits, and joyful early learning. (Classes run 9:00 AM to 1:30 PM).
         </p>
       </div>
 

@@ -109,7 +109,7 @@ export default function Welcome() {
               },
               {
                 title: "Extended Care for Parents",
-                desc: "Reliable, warm extended care till 5:30 / 6:00 PM with wholesome snack assistance, quiet rest zones, and engaging post-school play.",
+                desc: "Reliable, warm extended daycare from 9:30 AM – 5:30 PM with wholesome snack assistance, quiet rest zones, and engaging post-school play.",
                 icon: "🎒",
                 badge: "Extended Care",
               },

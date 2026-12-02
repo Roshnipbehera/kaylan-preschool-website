@@ -28,7 +28,7 @@ const TIME_SLOTS = [
   "10:00 AM – 11:00 AM (Morning Circle & Activity Time)",
   "11:30 AM – 12:30 PM (Montessori Lab & Snack Time)",
   "3:30 PM – 4:30 PM (Afternoon Play & Daycare Explorer)",
-  "5:00 PM – 6:00 PM (Working Parents Evening Walkthrough)",
+  "4:30 PM – 5:30 PM (Working Parents Evening Walkthrough)",
 ];
 
 const PROGRAMS = [
@@ -36,7 +36,7 @@ const PROGRAMS = [
   "Nursery L1 (3 – 4 Yrs)",
   "Junior KG L3 (4 – 5 Yrs)",
   "Senior KG L4 (5 – 6 Yrs)",
-  "Daycare (Ages 1 – 10 Yrs · Till 5:30 / 6:00 PM)",
+  "Daycare (Ages 1 – 10 Yrs · 9:30 AM – 5:30 PM)",
   "After-School Program (Ages 4 – 10 Yrs)",
 ];
 
