@@ -16,6 +16,7 @@ export const metadata: Metadata = {
     title: "Campus Facilities & Safety | Kaylan Preschool",
     description:
       "Take a tour of our child-safe green preschool campus in Electronic City Phase 1, Bangalore. CCTV security, Montessori labs, outdoor turf, and day-care nap suites.",
+    siteName: "Kaylan Preschool & Daycare",
     url: "/facilities",
   },
 };

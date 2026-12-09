@@ -16,6 +16,7 @@ export const metadata: Metadata = {
     title: "Academic Programs & Daycare | Kaylan Preschool",
     description:
       "Explore Playgroup, Nursery, Junior KG, Senior KG, and Extended Daycare programs at Kaylan Preschool Electronic City, Bangalore. Small batches, Montessori & Kreedo curriculum.",
+    siteName: "Kaylan Preschool & Daycare",
     url: "/programs",
   },
 };

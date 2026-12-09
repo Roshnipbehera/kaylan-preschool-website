@@ -4,11 +4,21 @@
 
 import { SITE_URL } from "@/lib/seo/siteUrl";
 
+export function websiteStructuredData() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "Kaylan Preschool & Daycare",
+    alternateName: ["Kaylan Preschool", "Kaylan"],
+    url: `${SITE_URL}/`,
+  };
+}
+
 export function preschoolStructuredData() {
   return {
     "@context": "https://schema.org",
     "@type": "Preschool",
-    name: "Kaylan Preschool",
+    name: "Kaylan Preschool & Daycare",
     description:
       "Kaylan Preschool in Bangalore blends Montessori-inspired learning with the Kreedo curriculum in a magical, storybook world of play, discovery, creativity and love.",
     url: SITE_URL,

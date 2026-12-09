@@ -16,6 +16,7 @@ export const metadata: Metadata = {
     title: "About Us | Kaylan Preschool",
     description:
       "Learn about Kaylan Preschool in Electronic City, Bangalore — our Montessori & Kreedo philosophy, loving educators, child-first environment, and safe green campus.",
+    siteName: "Kaylan Preschool & Daycare",
     url: "/about",
   },
 };
@@ -92,7 +93,7 @@ export default function AboutPage() {
               Where Every Child’s Story Begins With <span className="text-candy">Wonder</span>
             </h1>
             <p className="mt-6 text-lg sm:text-xl font-body text-[#5b4b6b] max-w-3xl mx-auto leading-relaxed">
-              Founded on the belief that early childhood should be an enchanting adventure of joyful play, 
+              Founded on the belief that early childhood should be an enchanting adventure of joyful play,
               Kaylan Preschool blends Montessori self-paced exploration with the scientifically proven Kreedo curriculum.
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-4">

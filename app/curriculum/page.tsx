@@ -16,6 +16,7 @@ export const metadata: Metadata = {
     title: "Curriculum & Methodology | Kaylan Preschool",
     description:
       "Learn about our Montessori-inspired & Kreedo integrated curriculum at Kaylan Preschool Bangalore. 6 discovery domains, sensory tactile apparatus, and stress-free milestone growth.",
+    siteName: "Kaylan Preschool & Daycare",
     url: "/curriculum",
   },
 };
@@ -121,7 +122,7 @@ export default function CurriculumPage() {
               The Joy of Learning Through <span className="text-candy">Discovery</span> 🧠
             </h1>
             <p className="mt-5 text-lg sm:text-xl font-body text-[#5b4b6b] max-w-3xl mx-auto leading-relaxed">
-              We replace memorization drills with scientific wooden materials, sensory inquiry, and love. 
+              We replace memorization drills with scientific wooden materials, sensory inquiry, and love.
               Here, learning isn’t a chore — it’s an irresistible daily adventure.
             </p>
           </div>

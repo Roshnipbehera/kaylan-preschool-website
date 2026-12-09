@@ -15,6 +15,7 @@ export const metadata: Metadata = {
     title: "Contact Us & Campus Location | Kaylan Preschool",
     description:
       "Contact Kaylan Preschool in Electronic City, Bangalore. Phone: +91 96636 30221, Email: info@kaylanpreschool.in. Get Google Maps driving directions and visit our campus.",
+    siteName: "Kaylan Preschool & Daycare",
     url: "/contact",
   },
 };

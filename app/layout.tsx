@@ -30,6 +30,7 @@ const plusJakarta = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  applicationName: "Kaylan Preschool & Daycare",
   verification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
     ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
     : undefined,
@@ -50,7 +51,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Kaylan Preschool | Where Little Dreams Begin",
     description: "A magical storybook world of play-based early learning in Bangalore.",
-    siteName: "Kaylan Preschool",
+    siteName: "Kaylan Preschool & Daycare",
     type: "website",
     locale: "en_IN",
   },

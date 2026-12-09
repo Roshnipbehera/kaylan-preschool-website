@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Parenting & Early Education Blog | Kaylan Preschool",
     description: "Parenting tips, curriculum deep-dives, and early childhood development insights from the Kaylan Preschool team.",
+    siteName: "Kaylan Preschool & Daycare",
     url: "/blog",
   },
 };

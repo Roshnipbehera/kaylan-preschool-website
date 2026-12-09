@@ -15,6 +15,7 @@ export const metadata: Metadata = {
     title: "Careers & Join Our Team | Kaylan Preschool",
     description:
       "Join the teaching family at Kaylan Preschool in Electronic City, Bangalore. Openings for Montessori guides, nursery educators, and daycare caretakers.",
+    siteName: "Kaylan Preschool & Daycare",
     url: "/careers",
   },
 };

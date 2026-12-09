@@ -17,6 +17,7 @@ export const metadata: Metadata = {
     title: "Photo Gallery | Kaylan Preschool",
     description:
       "Authentic photos and moments of classroom life, Montessori sensorial exploration, arts & craft, and festival celebrations at Kaylan Preschool Bangalore.",
+    siteName: "Kaylan Preschool & Daycare",
     url: "/gallery",
   },
 };

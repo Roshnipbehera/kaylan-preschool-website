@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Events & Celebrations | Kaylan Preschool",
     description: "Upcoming events, celebrations, and open houses at Kaylan Preschool — with a live countdown and easy RSVP.",
+    siteName: "Kaylan Preschool & Daycare",
     url: "/events",
   },
 };

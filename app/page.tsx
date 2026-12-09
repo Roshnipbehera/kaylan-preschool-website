@@ -12,6 +12,7 @@ import Admissions from "@/components/Admissions";
 import FAQ from "@/components/FAQ";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import { websiteStructuredData } from "@/lib/seo/structuredData";
 
 export const metadata: Metadata = {
   title: "Kaylan Preschool | Where Little Dreams Begin — Electronic City, Bangalore",
@@ -24,6 +25,9 @@ export const metadata: Metadata = {
     title: "Kaylan Preschool | Where Little Dreams Begin — Electronic City, Bangalore",
     description:
       "A magical storybook world of play-based early learning, Montessori sensorial exploration, and caring educators in Bangalore.",
+    siteName: "Kaylan Preschool & Daycare",
+    type: "website",
+    locale: "en_IN",
     url: "/",
   },
 };
@@ -31,6 +35,11 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <main id="main-content">
+      <script
+        type="application/ld+json"
+        // eslint-disable-next-line react/no-danger
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteStructuredData()) }}
+      />
       <Navbar />
       <Hero />
       <Welcome />

@@ -29,6 +29,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
     openGraph: {
       title: `${post.title} | Kaylan Preschool Blog`,
       description: post.excerpt,
+      siteName: "Kaylan Preschool & Daycare",
       url: `/blog/${post.slug}`,
       type: "article",
       images: post.coverImageUrl ? [{ url: post.coverImageUrl }] : undefined,

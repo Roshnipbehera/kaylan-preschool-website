@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Apply for Admission | Kaylan Preschool",
     description: "Start your child's journey with Kaylan Preschool -- complete our simple 5-step admission application.",
+    siteName: "Kaylan Preschool & Daycare",
     url: "/admissions/apply",
   },
 };
